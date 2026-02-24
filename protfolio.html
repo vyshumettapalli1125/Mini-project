@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>protfolio website</title>
+    <style>
+        * {
+            margin:0;
+            padding:0;
+        }
+        header{
+            padding:20px;
+            background:black;
+            height:50px;
+        }
+        header ul li{
+            display:inline;
+        }
+        header ul{
+            list-style:none;
+        }
+        header ul li a{
+            padding:2px;
+            color:white;
+            background:rgb(71, 181, 211);
+            font-size:19px;
+        }
+        .hero{
+            background:linear-gradient(to right,blue,lightgrey);
+            color:white;
+            padding:10px;
+            height:auto;
+            display:grid;
+            grid-template-columns:40% 60%;   
+             }
+             .hero div{
+                padding:10px;
+                height:400px;
+                margin:10px;
+             }
+             .image img{
+                 height:300px;
+                 width:300px;
+                 border-radius:50%;
+                 box-shadow:0px 0px 15px rgb(101,237,221);
+             }
+             .about{
+                padding:10px;
+                height:auto;
+                display:grid;
+                grid-template-columns:40% 60%;
+             }
+             .about div{
+                padding:5px;
+                height:400px;
+                margin:10px;
+                font-size:20px;
+             }
+            .about .company_image img{
+                height:300px;
+                width:100%;
+                border-radius:15px;
+            }
+            .cards{
+                padding:20px;
+                background:rgb(214, 237, 111);
+                display:flex;
+                justify-content:center;
+                gap:20px;
+            }
+            .cards div{
+                padding:10px;
+                background:rgb(227, 199, 199);
+                height:300px;
+                width:200px;
+                border-radius:15px;
+                transition:linear 0.3s;
+            }
+            .cards div:hover{
+                transform:scale(1.08,1.08);
+                box-shadow:0px 0px 20px aqua;
+            }
+            .contact{
+                 height:auto;
+            }
+            .contact form{
+                padding:20px;
+                width:80%;
+                margin:auto;
+                margin-bottom:100px;
+                margin-top:100px;
+                box-shadow:0px 0px 20px rgb(129, 229, 129);
+                background-color:rgb(230, 163, 40);
+            }
+            .contact form input{
+                width:98%;
+                padding: 10px;
+                margin-top:10px;
+            }
+            .contact form textarea{
+                width:98%;
+                height:150px;
+            }
+            footer{
+                background:black;
+                color:white;
+                font-size:20px;
+                text-align:center;
+                padding:20px;
+            }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <ul>
+                <li><a href="#">Home</a></li>
+                 <li><a href="#">About</a></li>
+                  <li><a href="#">Contact</a></li>
+            </ul>
+        </header>
+        <!--section part-->
+        <section>
+            <div class="hero">
+                <div class="title">
+                    <h2>Hello,I am vyshnavi.</h2>
+                       <h3>vyshu.mettapalli@gmail.com</h3>
+                    
+                    <h6>I am a fullstack webdeveloper.
+
+                        Develop a modern, responsive website using HTML, CSS, and JavaScript (or React). 
+                        The project should feature reusable components, clean UI/UX design, smooth animations, 
+                        and accessibility best practices.
+                    </h6>
+                </div>
+                <div class="image">
+                    <img src="image.jpg" alt="image.jpg">
+                </div>
+            </div>
+            <!--About contact-->
+            <div class="about">
+                <div class="company_image">
+                    <img src="company.jpg" alt="company.image">
+                </div>
+                <div class="content">
+                    <h2>About</h2>
+                <p>
+                    Along with the smooth flow of sentences, a paragraph’s coherence may also be related to its length.
+                     If you have written a very long paragraph, one that fills a double-spaced typed page, for example,
+                    you should check it carefully to see if it should start a new paragraph where the original paragraph 
+                    wanders from its controlling idea.  On the other hand, if a paragraph is very short (only one or two sentences),
+                    you may need to develop its controlling idea more thoroughly, or combine it with another paragraph.
+                    With a focus on innovation, clarity, and integrity, we work hard to turn ideas into results.
+                    Every project we take on is guided by attention to detail, open communication, and a commitment
+                    to doing things right.Whether you’re just getting started or looking to grow, we’re here to support
+                    you every step of the way.
+                    </p>
+                </div>
+            </div>
+            <!--project section-->
+            <div class="projects">
+                <div class="cards">
+                    <div class="card 1">UI/UX DESIGN</div>
+                    <div class="card 2">WEB APP DEVELOPMENT</div>
+                    <div class="card 3">MOBILE APPLICATION DEVELOPMENT</div>
+                </div>
+            </div>
+            <!--contact section-->
+            <div class="contact">
+                <form action="">
+                    <input type ="text" placeholder="Enter your Name"><br>
+                    <input type ="Email" placeholder="Enter your Email"><br>
+                    <input type ="number" placeholder="Enter your mobile no"><br>
+                    <textarea></textarea><br>
+                    <input type ="submit" value="contact us">
+                </form>
+            </div>
+        </section>
+        <footer><p>&copy</p></footer>
+    </div>
+</body>
+</html>
